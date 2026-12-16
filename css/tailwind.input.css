@@ -1,0 +1,8 @@
+﻿/* The existing storefront component rules are being compiled into the Tailwind build
+   during the migration so every frontend page keeps its current visual behavior. */
+@import './tailwind.components.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+

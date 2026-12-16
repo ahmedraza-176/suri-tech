@@ -1,0 +1,5 @@
+SetEnv GOOGLE_CLIENT_ID "173194016957-l58p6dn7j8pqdhuvpr5sreh63b84rp7v.apps.googleusercontent.com"
+SetEnv GOOGLE_REDIRECT_URI "http://localhost/E-commerce-store/auth/google-callback.php"
+
+# Add your newly rotated OAuth client secret locally, then remove the leading #.
+# SetEnv GOOGLE_CLIENT_SECRET "your-new-client-secret"

@@ -1,0 +1,36 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Private credentials
+/config/google-auth.php
+/config/mail.php
+/config/safepay.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Private customer uploads
+/uploads/device-requests/
+
+# Database backups
+*.sql
+*.sql.zip
+
+# Logs
+*.log
+error_log
+/config/connection.php
+/config/safepay.php
+/test-email.php
+/config/text.txt
+/config/connection.php
+/config/google-auth.php
+/config/mail.php
+/config/safepay.php
+/config/text.txt
+/test-email.php
+/uploads/device-requests/
