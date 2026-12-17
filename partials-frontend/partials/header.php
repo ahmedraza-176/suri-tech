@@ -2882,8 +2882,8 @@ a {
                 </div>
 
                 <div class="store-promo">
-                    <svg class="store-ico"><use href="#i-laptop"/></svg>
-                    <h5>Power<br>Your Passion</h5>
+                    <svg class="store-ico "><use href="#i-laptop"/></svg>
+                    <h5 class="text-white">Power<br>Your Passion</h5>
                     <p>Latest laptops &amp; PCs. Best prices. Trusted by gamers &amp; creators.</p>
                     <a href="<?= $e($shopUrl) ?>">
                         Shop Now

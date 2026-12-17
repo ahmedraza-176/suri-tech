@@ -3170,6 +3170,76 @@ body {
 .store-cart-product-link:hover {
     color: #0866f5;
 }   
+.detail-compare-button {
+    width: 100%;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border: 0;
+    background: transparent;
+    color: #cbd5e1;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.detail-compare-button svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.detail-compare-button:hover {
+    color: #3b82f6;
+}
+.detail-compare-form {
+    margin: 0;
+}
+
+.detail-compare-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 4px 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #536176;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.detail-compare-button svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+.detail-compare-button:hover {
+    color: #0866f5;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+body.store-dark-mode.product-detail-page .detail-compare-button {
+    color: #cbd5e1;
+}
+
+body.store-dark-mode.product-detail-page .detail-compare-button:hover {
+    color: #60a5fa;
+}
     </style>
 
 
@@ -3515,6 +3585,30 @@ body {
                     </button>
 
                 </form>
+                <!-- COMPARE PRODUCT -->
+
+<form
+    action="<?= $storeBase ?>/compare/add.php"
+    method="POST"
+    class="detail-compare-form"
+>
+    <input
+        type="hidden"
+        name="product_id"
+        value="<?= (int)$product['id'] ?>"
+    >
+
+    <button type="submit" class="detail-compare-button">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 4v16"></path>
+            <path d="M16 4v16"></path>
+            <path d="M3 8h10"></path>
+            <path d="M11 16h10"></path>
+        </svg>
+
+        <span>Compare Product</span>
+    </button>
+</form>
 
             </section>
 
